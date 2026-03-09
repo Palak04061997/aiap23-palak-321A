@@ -1,0 +1,4 @@
+data/online_shopping.db
+__pycache__/
+*.pyc
+.ipynb_checkpoints
